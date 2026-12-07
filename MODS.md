@@ -35,7 +35,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [ButterLib](https://steamcommunity.com/sharedfiles/filedetails/?id=2859232415) | In the pack | v2.12.0 | 1 works, 0 broken | 2026-11-12 |  |
 | [UIExtenderEx](https://steamcommunity.com/sharedfiles/filedetails/?id=2859222409) | In the pack | v3.0.3 | 1 works, 0 broken | 2026-11-12 |  |
 | [Mod Configuration Menu v5](https://www.nexusmods.com/mountandblade2bannerlord/mods/612) | In the pack | v5.12.3 | 1 works, 0 broken | 2026-11-12 |  |
-| [Realistic Battle Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492) | In the pack | v4.5.4 | 1 works, 1 broken | 2026-12-02 |  |
+| [Realistic Battle Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492) | In the pack | v4.5.4 | 1 works, 2 broken | 2026-12-06 |  |
 | [Expanded Armoury](https://www.nexusmods.com/mountandblade2bannerlord/mods/11487) | In the pack | e1.5.2 | 1 works, 1 broken | 2026-11-12 | Also install the FIX file from the same Nexus page (EBA.TableauCrashFix.dll). Without it the armour can crash the game. |
 | [Swadian Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=2875090166) | In the pack | v1.0.0 | 1 works, 0 broken | 2026-11-12 |  |
 | [Open Source Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=3011479883) | In the pack | v2.0.0 | 1 works, 0 broken | 2026-11-12 |  |
