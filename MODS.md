@@ -33,7 +33,7 @@ The AD1259 tools currently support the Bannerlord 1.4.8 stack below. The AD1259 
 
 | Mod | Version | Players | Played on | Note |
 | --- | --- | --- | --- | --- |
-| [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2859188632) | v2.4.2.248 | 1 works, 0 broken<br>last 2026-11-12 | Mod v2.4.2.248<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |
+| [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2859188632) | v2.4.2.248 | 1 works, 0 broken<br>last 2026-11-12 | Coop v0.1.7<br>Bannerlord v1.4.8 |  |
 | [ButterLib](https://steamcommunity.com/sharedfiles/filedetails/?id=2859232415) | v2.12.0 | 1 works, 0 broken<br>last 2026-11-12 | Mod v2.12.0<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |
 | [UIExtenderEx](https://steamcommunity.com/sharedfiles/filedetails/?id=2859222409) | v3.0.3 | 1 works, 0 broken<br>last 2026-11-12 | Mod v3.0.3<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |
 | [Mod Configuration Menu v5](https://www.nexusmods.com/mountandblade2bannerlord/mods/612) | v5.12.3 | 1 works, 0 broken<br>last 2026-11-12 | Mod v5.13.1<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |
