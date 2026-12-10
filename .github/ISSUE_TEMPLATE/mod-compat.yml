@@ -41,19 +41,19 @@ body:
     id: ad1259_version
     attributes:
       label: AD1259 version
-      placeholder: "1.4.6"
+      placeholder: "1.5.7"
     validations:
       required: true
   - type: input
     id: coop_version
     attributes:
       label: Coop version
-      placeholder: "v0.1.7"
+      placeholder: "v0.1.8"
   - type: input
     id: game_version
     attributes:
       label: Bannerlord version
-      placeholder: "v1.4.8"
+      placeholder: "v1.5.7"
   - type: textarea
     id: details
     attributes:

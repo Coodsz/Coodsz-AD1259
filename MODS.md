@@ -9,12 +9,12 @@ This page is written again on its own from [compat/ad1259-mod-compat.json](compa
 
 | | Version |
 | --- | --- |
-| **Bannerlord** | v1.4.8 |
-| **Coop** | v0.1.7 or v0.1.6 |
-| **AD1259** | v1.4.6 |
+| **Bannerlord** | v1.5.7 or v1.4.8 |
+| **Coop** | v0.1.8 from Coop's GitHub release on Bannerlord 1.5.7, v0.1.7 or v0.1.6 from the Steam Workshop on Bannerlord 1.4.8 |
+| **AD1259** | v1.5.7 on Bannerlord 1.5.7, v1.4.6 on Bannerlord 1.4.8 |
 | **Tools** | [Coodsz AD1259 tools](https://github.com/Coodsz/Coodsz-AD1259/releases/latest) |
 
-The AD1259 tools currently support the Bannerlord 1.4.8 stack below. The AD1259 build for Bannerlord 1.5.7 has not been verified with Coop v0.1.8.
+The AD1259 tools work on Bannerlord 1.5.7 and still on Bannerlord 1.4.8, and check for the mods that go with the game you have. The pack below shows the Bannerlord 1.4.8 versions. On Bannerlord 1.5.7 the pack takes AD1259 1.5.7, Realistic Battle Mod 4.8.1 from Nexus Mods, Settlement Icons - Redesign 1.1.5 and Coop 0.1.8 from Coop's GitHub release, and the README has the whole 1.5.7 list. Coop 0.1.9 is taken too, but nobody has tested it with AD1259 yet.
 
 ## Statuses
 
@@ -55,4 +55,4 @@ game) and pick Works or Broken for each mod. No GitHub account is needed. A repo
 day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-AD1259/issues/new?template=mod-compat.yml).
 
-14 mods. List updated 2026-10-24.
+14 mods. List updated 2026-12-09.
