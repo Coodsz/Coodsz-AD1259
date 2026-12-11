@@ -8,7 +8,7 @@
   "updated": "2026-12-09",
   "stackNote": "The AD1259 tools work on Bannerlord 1.5.7 and still on Bannerlord 1.4.8, and check for the mods that go with the game you have. The pack below shows the Bannerlord 1.4.8 versions. On Bannerlord 1.5.7 the pack takes AD1259 1.5.7, Realistic Battle Mod 4.8.1 from Nexus Mods, Settlement Icons - Redesign 1.1.5 and Coop 0.1.8 from Coop's GitHub release, and the README has the whole 1.5.7 list. Coop 0.1.9 is taken too, but nobody has tested it with AD1259 yet.",
   "mods": [
-    { "id": "Bannerlord.Harmony", "name": "Harmony", "version": "v2.4.2.248", "workshopId": "2859188632", "tag": "pack", "works": 1, "broken": 0, "lastReport": "2026-11-12", "played": {"coop":"v0.1.7","game":"v1.4.8"} },
+    { "id": "Bannerlord.Harmony", "name": "Harmony", "version": "v2.4.2.248", "workshopId": "2859188632", "tag": "pack", "works": 1, "broken": 1, "lastReport": "2026-12-10", "played": {"coop":"v0.1.7","game":"v1.4.8"} },
     { "id": "Bannerlord.ButterLib", "name": "ButterLib", "version": "v2.12.0", "workshopId": "2859232415", "tag": "pack", "works": 1, "broken": 0, "lastReport": "2026-11-12", "played": {"mod":"v2.12.0","coop":"v0.1.7","game":"v1.4.8"} },
     { "id": "Bannerlord.UIExtenderEx", "name": "UIExtenderEx", "version": "v3.0.3", "workshopId": "2859222409", "tag": "pack", "works": 1, "broken": 0, "lastReport": "2026-11-12", "played": {"mod":"v3.0.3","coop":"v0.1.7","game":"v1.4.8"} },
     { "id": "Bannerlord.MBOptionScreen", "name": "Mod Configuration Menu v5", "version": "v5.12.3", "nexusId": "612", "tag": "pack", "works": 1, "broken": 0, "lastReport": "2026-11-12", "played": {"mod":"v5.13.1","coop":"v0.1.7","game":"v1.4.8"} },
