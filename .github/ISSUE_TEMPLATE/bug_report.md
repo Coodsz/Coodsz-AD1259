@@ -37,7 +37,7 @@ Coop version:
 
 ## Logs or report code
 <!--
-The easiest way is to use Send crash report or Send my logs in the tool and paste the code you get here, it looks like CR-7KQ2M.
+The easiest way is to use Send crash report or Report a problem in the tool and paste the code you get here, it looks like CR-7KQ2M.
 If you can't send a report, attach the log files instead. Please don't paste passwords or your Steam id.
 -->
 
